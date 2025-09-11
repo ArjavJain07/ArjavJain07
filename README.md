@@ -91,8 +91,6 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/ArjavJain07/ArjavJain07/output/snake.svg" alt="Snake animation" />
-
 ###
 
 <img align="right" height="150" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWdna3p1ZjVxa3UyazQ1Z2c0ZGZ6ZmNsMjRhYTUwYzY2c2hweG83eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jTNG3RF6EwbkpD4LZx/giphy.gif"  />
